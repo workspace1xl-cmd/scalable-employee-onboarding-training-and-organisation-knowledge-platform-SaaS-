@@ -13,9 +13,9 @@ The recommended delivery sequence preserves tenant isolation from the first migr
 | Phase 0 — design package | 6–15 Aug 2026 | Approve scope, content model, architecture, governance, and prototype | 6–7 Aug: discovery assumptions and shared glossary; 8–10 Aug: curriculum, mistakes catalogue, matrix, SOP taxonomy; 11–12 Aug: architecture, tenancy, assessment; 13–14 Aug: seven wireframes and stakeholder review; 15 Aug: decision log, acceptance, Phase 1 backlog | Executive sponsor; HR, IT, Finance, Admin, Legal and business owner availability; access to current policies and process lists |
 | Phase 1 — single-organisation MVP | Recommended 10–12 weeks after Phase 0 | Production-ready core learning, knowledge, responsibility and admin workflows for the first organisation | Foundation and tenancy; SSO/user sync; Responsibility Matrix; SOP/document metadata; keyword search; training player and quizzes; certificates; admin publishing; reminders; pilot; production launch | Approved Phase 0; identity provider; policy/SOP source files; named content owners; security review; environments |
 | Phase 2 — AI search, analytics and advanced assessment | Recommended 8–10 weeks after stable MVP | Grounded semantic answers, deeper analytics, assessment controls and admin insight | pgvector ingestion; LangGraph retrieval flow; citations/confidence; unresolved-query routing; dashboards; question banks/randomisation; refresher automation; quality evaluation | Sufficient approved content; search relevance test set; data classification; Phase 1 telemetry; AI risk approval |
-| Phase 3 — multi-organisation rollout | Recommended 12–16 weeks, then rolling onboarding | Safely onboard multiple organisations without rebuilding the core | Tenant provisioning; per-tenant configuration; stronger isolation tests; subscription entitlements; onboarding wizard; tenant admin; operational runbooks; first 3 design partners; progressive rollout to 100+ | Isolation audit; billing policy; support model; residency decision; platform SLOs; repeatable migration/onboarding process |
+| Phase 3 — multi-organisation rollout | Recommended 12–16 weeks, then rolling onboarding | Safely onboard multiple organisations without rebuilding the core | Tenant provisioning; per-tenant configuration; stronger isolation tests; subscription entitlements; onboarding wizard; tenant admin; operational runbooks; first 3 design partners; progressive rollout to 100+ | Isolation audit; entitlement policy; support model; residency decision; platform SLOs; repeatable migration/onboarding process |
 
-Durations are planning ranges, not commitments. **Team size and cost:** organisation to supply after staffing and procurement decisions; recommended planning method is role-capacity estimation against the task backlog in [09-phase-1-implementation-roadmap.md](09-phase-1-implementation-roadmap.md).
+Durations are planning ranges, not commitments. Delivery capacity should be assigned through role-capacity estimation against the task backlog in [09-phase-1-implementation-roadmap.md](09-phase-1-implementation-roadmap.md).
 
 ## Phase 0 day-by-day plan
 
@@ -78,7 +78,7 @@ Durations are planning ranges, not commitments. **Team size and cost:** organisa
 - AI responses cite approved sources and abstain/escalate below the confidence policy.
 - Tenant boundary tests cover application, database, storage, vector retrieval, cache, logs and automation.
 - Provisioning, entitlement, export, suspension and deletion are documented and tested.
-- Support, billing, residency and per-org customisation policies are approved.
+- Support, entitlements, residency and per-org customisation policies are approved.
 
 ## Risks and mitigations
 

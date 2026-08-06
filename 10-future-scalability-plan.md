@@ -45,11 +45,9 @@ Routing uses an internal tenant registry after authentication. Never expose infr
 - No arbitrary CSS/JavaScript injection or unsupported assessment algorithms.
 - Novel needs use versioned extension metadata, webhooks/integration contracts or reviewed platform capabilities; they enter product governance rather than private patches.
 
-## Subscription and billing considerations
+## Subscription and entitlement controls
 
-Recommended commercial model is a platform base fee plus active employee seats, with plan entitlements for advanced AI/analytics/integrations and metered overage only where cost is genuinely variable (for example high-volume document processing). Define active-seat counting, invited/suspended/alumni treatment, minimum term, proration, tax/currency, trial, renewal, grace, refunds and overage caps before implementation.
-
-Store billing customer/subscription/entitlement references separately from learning records. Payment failure may restrict new admin configuration after a grace period but should not erase data or immediately block employees from mandatory evidence; suspension behaviour must be contractual. Webhooks are signed, idempotent and reconciled. Provide usage visibility and alerts before overage. Enterprise contracts may use invoicing and negotiated entitlements while the same entitlement service controls features.
+Store subscription and entitlement references separately from learning records. Entitlements control approved features, integrations, isolation tier and organisation limits without changing training evidence or content history. Changes are signed or administrator-authorised, idempotent, auditable and reconciled. Suspension must preserve governed records and follow the approved retention/export process.
 
 ## New-organisation onboarding flow
 
@@ -90,7 +88,7 @@ Define service hours, severity, acknowledgement/restore targets, communication c
 |---|---|---|
 | 1–3 design partners | Assisted onboarding; validate configuration boundaries and support | Repeatable provisioning, zero critical isolation failures, documented time-to-value |
 | 4–20 organisations | Self-service imports, template library, tenant health and entitlements | Most onboardings need no engineering; support and workflow failures within targets |
-| 21–50 organisations | Regional capacity, noisy-tenant controls, stronger automation and billing reconciliation | Load/failover tests pass projected peak; monthly access/isolation evidence automated |
+| 21–50 organisations | Regional capacity, noisy-tenant controls, stronger automation and entitlement reconciliation | Load/failover tests pass projected peak; monthly access/isolation evidence automated |
 | 51–100+ organisations | Isolation tiers, regional operations, mature SRE/support/compliance packages | SLOs sustained, recovery rehearsed, tenant deletion/export and dedicated placement proven |
 
 ## Metrics and guardrails

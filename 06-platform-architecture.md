@@ -118,4 +118,4 @@ Start with roles: Employee, Manager, Content Owner, Learning Admin, Organisation
 
 ## Phase boundaries
 
-Phase 1 uses structured/keyword search and establishes tenant-safe foundations. Phase 2 adds embeddings and LangGraph only after approved content and a representative evaluation set exist. Phase 3 adds automated tenant provisioning, entitlement/billing controls and optional isolation tiers without changing domain contracts.
+Phase 1 uses structured/keyword search and establishes tenant-safe foundations. Phase 2 adds embeddings and LangGraph only after approved content and a representative evaluation set exist. Phase 3 adds automated tenant provisioning, entitlement controls and optional isolation tiers without changing domain contracts.

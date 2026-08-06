@@ -1,5 +1,28 @@
 # 2. Training Curriculum
 
+**Current status:** the 28-module curriculum map, learning paths and production standard are defined. Full organisation-specific scripts, media, question banks and approvals are completed through the controlled production plan below, with the final curriculum package targeted for **15 August 2026**.
+
+## Curriculum completion plan to 15 August
+
+| Date | Activity | Primary participants | Output / quality gate |
+|---|---|---|---|
+| 6–7 Aug | Collect policies, SOPs, role profiles, incidents, FAQs and required compliance topics | Product Owner, HR/L&D, IT/Security, Legal/Compliance, department SMEs | Source register with owner, version, classification and gaps; no unverified source enters authoring |
+| 8 Aug | Confirm audiences, role paths, mandatory/optional status and learning priorities | HR/L&D, department heads, Compliance | Approved audience-to-module matrix and priority order |
+| 9 Aug | Finalise observable objectives and module storyboards | Instructional Designer, SMEs | 3–6 measurable objectives, scenario outline, linked Activity/SOP and assessment intent for every module |
+| 10–11 Aug | Author scripts, examples, job aids and knowledge checks | Instructional Designer, SMEs, content editors | Complete first draft using organisation language; accessibility transcript and source citations included |
+| 12 Aug | Build final assessments and certification mapping | Learning Owner, Compliance, Security SMEs | Question blueprint, critical questions, pass rules, remediation and certificate conditions |
+| 13 Aug | SME and policy-owner review | Department owners, policy owners, Legal/Compliance | Accuracy approval or logged corrections; contradictions resolved against the source register |
+| 14 Aug | Edit, accessibility and platform readiness QA | Content editor, accessibility reviewer, Platform Admin | Plain-language, WCAG-ready content package; links, metadata, version and ownership validated |
+| 15 Aug | Final approval and release baseline | Executive sponsor, Product Owner, Learning Owner | Signed curriculum register, approved launch subset and deferred-content backlog |
+
+### Production controls
+
+- One accountable owner and one subject-matter approver per module; reviewers cannot approve unresolved policy conflicts.
+- Every fact links to a current approved policy, SOP or Responsibility Matrix Activity.
+- Each module includes explicit mistakes to avoid, realistic scenarios, a knowledge check every 5–8 minutes and an accessible transcript.
+- Questions are reviewed separately from scripts to test the stated objectives rather than memory of wording.
+- Change control records source version, author, reviewer, approval, effective date and next review date.
+
 ## Curriculum model
 
 Each module is versioned and contains: purpose, objectives, content blocks, examples/scenarios, linked SOPs and Activities, knowledge checks, final quiz where required, accessibility transcript, owner, approver, effective date and next review date. Recommended microlearning length is 10–25 minutes, with longer topics split into chapters. Role-specific Learning Paths add modules without duplicating shared content.

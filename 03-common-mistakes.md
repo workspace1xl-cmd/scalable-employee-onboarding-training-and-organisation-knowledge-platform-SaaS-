@@ -1,5 +1,25 @@
 # 3. Comprehensive Common-Mistakes Catalogue
 
+**Current status:** a 118-item cross-functional baseline catalogue and training mapping are defined. The organisation-specific exhaustive register is completed through department validation, evidence review and deduplication, with final sign-off targeted for **15 August 2026**.
+
+## Mistakes-register completion plan to 15 August
+
+| Date | Activity | Evidence / participants | Output / quality gate |
+|---|---|---|---|
+| 6–7 Aug | Collect recurring-error evidence | Help desk tickets, audit findings, HR queries, finance rework, incidents, complaints, search gaps and existing checklists | Evidence register using anonymised patterns; no employee names or disciplinary conclusions |
+| 8 Aug | Run department workshops | HR, IT, Security, Finance, Procurement, Admin, Legal/Compliance, Sales, Marketing, Operations and managers | Department-specific additions, high-risk scenarios and missing process controls |
+| 9 Aug | Normalise and deduplicate | Product analyst, process owners, Instructional Designer | One behaviour per item; duplicates merged; causes separated from symptoms |
+| 10 Aug | Classify risk and expected behaviour | Security, Compliance, HR/L&D and process owners | Category, severity, affected role, impact and clear expected behaviour for every item |
+| 11 Aug | Map prevention controls | SOP owners, Product Owner, Learning Owner | Each item mapped to training, SOP step, product guardrail, admin report or coaching prompt |
+| 12 Aug | Validate against policies and actual workflows | Policy owners and department heads | Conflicts removed; current channels, owners and escalation paths confirmed |
+| 13 Aug | Integrate with curriculum and assessments | Instructional Designer and assessment reviewer | Module and question coverage; critical behaviours receive scenario-based assessment |
+| 14 Aug | Quality and privacy review | Content Governance, Privacy/Security | Consistent wording, no personal blame, no sensitive case detail, traceable source/evidence class |
+| 15 Aug | Approve and baseline | Product Owner and department heads | Signed catalogue version, owner per category and quarterly update process |
+
+### Required record fields
+
+Every final item carries: unique ID, department/category, affected roles, behaviour, impact, expected behaviour, severity, evidence class, linked Activity/SOP, linked module/question objective, prevention control, accountable owner, review date and status. The catalogue is used for prevention and coaching—not employee scoring.
+
 ## How to use this catalogue
 
 This is a prevention and coaching catalogue, not a disciplinary checklist. Every item should become one or more of: explicit training content, an SOP control, a product guardrail, an admin report, or a manager coaching prompt. **Training: Yes** means the behaviour should be explicitly taught in the linked module(s); **Targeted** means role-based or brief reinforcement is enough. Severity is a recommended planning priority: Critical may cause safety, security, legal, financial or material trust harm; High can disrupt operations or expose controlled information; Medium creates recurring delay, ambiguity or rework.

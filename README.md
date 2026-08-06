@@ -1,13 +1,12 @@
-# Employee Enablement Platform — Phase 0 Design Package
+# Employee Onboarding, Training & Organisation Knowledge Platform
 
-**Planning baseline:** 6 August 2026  
-**Phase 0 target:** 15 August 2026  
+**Document:** Executive project blueprint and Phase 0 design package
 **Scope:** employee onboarding and mandatory training, organisational knowledge, and responsibility ownership.  
 **Required stack:** Next.js, FastAPI, LangGraph, Supabase/PostgreSQL with pgvector, n8n, and Node.js auxiliary services.
 
 ## Package index
 
-**Management handoff:** [Open Today’s complete delivery pack](TODAY-DELIVERY.md)
+**Executive index:** [Open the complete project blueprint](PROJECT-BLUEPRINT.md)
 
 1. [Project plan](01-project-plan.md)
 2. [Training curriculum](02-training-curriculum.md)

@@ -2,7 +2,7 @@
 
 ## MVP boundary
 
-Phase 1 delivers authenticated employee/admin experiences, structured Responsibility Matrix and SOP metadata, controlled publishing, keyword/filter search, versioned training, quizzes, completion/certificates, assignment reminders, baseline analytics, audit and production operations. It deliberately excludes generative answers, pgvector retrieval, advanced question randomisation, subscription billing and self-service multi-org onboarding; the schema and controls already support later phases.
+Phase 1 delivers authenticated employee/admin experiences, structured Responsibility Matrix and SOP metadata, controlled publishing, keyword/filter search, versioned training, quizzes, completion/certificates, assignment reminders, baseline analytics, audit and production operations. It deliberately excludes generative answers, pgvector retrieval, advanced question randomisation and self-service multi-org onboarding; the schema and controls already support later phases.
 
 Recommended duration is 10–12 weeks after the 15 Aug 2026 Phase 0 gate, contingent on content and identity readiness. Work can overlap where dependencies allow; sequence is expressed as work packages rather than fabricated staffing.
 
@@ -10,7 +10,7 @@ Recommended duration is 10–12 weeks after the 15 Aug 2026 Phase 0 gate, contin
 
 | WP / indicative time | Task-level scope | Exit evidence | Dependencies |
 |---|---|---|---|
-| WP0 Mobilise (2–3 days) | Confirm decision log; nominate product/content/security/operations owners; define acceptance and release governance; inventory source policies/SOPs/users; agree pilot cohort; estimate team and cost placeholders | Signed MVP scope, owner list, source inventory, risk register, delivery board | Phase 0 gate |
+| WP0 Mobilise (2–3 days) | Confirm decision log; nominate product/content/security/operations owners; define acceptance and release governance; inventory source policies/SOPs/users; agree pilot cohort; assign delivery capacity by work package | Signed MVP scope, owner list, source inventory, risk register, delivery board | Phase 0 gate |
 | WP1 Engineering foundation (week 1) | Repositories/workspaces; dev/staging/prod design; CI checks; configuration/secrets pattern; FastAPI/Next.js baseline; migration workflow; trace IDs; decision records; dependency policy | Repeatable dev setup, gated build/test, environment runbook | WP0; hosting/procurement decisions |
 | WP2 Identity and tenancy (weeks 1–2) | Integrate chosen SSO; model organisations/memberships/departments/roles; server tenant resolution; RBAC/relationship rules; admin MFA policy; session expiry; synthetic seed; RLS and cross-tenant negative tests | User can authenticate into authorised org only; permission matrix passes; no client service key | Identity provider; WP1 |
 | WP3 Core data and audit (weeks 2–3) | PostgreSQL schemas with `org_id`; composite references; version/status model; audit events; transactional outbox; private storage; signed access; retention metadata; backup/restore design | Migrations reviewed; CRUD/service tests; audit coverage; restore test plan | WP1–2 |
