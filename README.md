@@ -7,6 +7,8 @@
 
 ## Package index
 
+**Management handoff:** [Open Today’s complete delivery pack](TODAY-DELIVERY.md)
+
 1. [Project plan](01-project-plan.md)
 2. [Training curriculum](02-training-curriculum.md)
 3. [Common operational mistakes catalogue](03-common-mistakes.md)
